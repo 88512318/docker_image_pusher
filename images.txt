@@ -1,1 +1,1 @@
-alpine:latest
+cslev/llamacpp-cuda-arm64:latest
