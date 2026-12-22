@@ -39,6 +39,19 @@ jobs:
         remove-codeql: 'true'
         build-mount-path: '/var/lib/docker/'
 
+    - name: 剖析根分区空间去向
+      run: |
+        echo "=== 根分区一级目录占用排名 ==="
+        sudo du -xh --max-depth=1 / 2>/dev/null | sort -rh | head -15
+        echo ""
+        echo "=== runner工作目录占用 ==="
+        du -sh /home/runner/* 2>/dev/null | sort -rh | head -10
+        echo ""
+        echo "=== Docker数据目录确认 ==="
+        docker info 2>/dev/null | grep -i "Docker Root Dir"
+        df -h /var/lib/docker
+
+    
     - name: Restart docker
       run: sudo service docker restart
 
