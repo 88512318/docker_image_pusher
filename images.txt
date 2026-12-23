@@ -1,1 +1,2 @@
-ghcr.io/ggml-org/llama.cpp:server-cuda
+--platform linux/arm64 ghcr.io/ggml-org/llama.cpp:server-cuda
+--platform linux/amd64 ghcr.io/ggml-org/llama.cpp:server-cuda
