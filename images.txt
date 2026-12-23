@@ -1,1 +1,1 @@
-cslev/llamacpp-cuda-arm64:latest
+ghcr.io/ggml-org/llama.cpp:server-cuda
